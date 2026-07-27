@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ofd:Page xmlns:ofd="http://www.ofdspec.org/2016">
+  <ofd:Content>
+    <ofd:Layer>
+      <ofd:TextObject>
+        <ofd:TextCode Content="电子发票（普通发票）" />
+        <ofd:TextCode Content="发票号码：25000000000000000998" />
+        <ofd:TextCode Content="开票日期：2026年07月18日" />
+        <ofd:TextCode Content="购买方名称：澄明创新科技有限公司（合成）" />
+        <ofd:TextCode Content="销售方名称：纸舟测试服务有限公司（合成）" />
+        <ofd:TextCode Content="项目名称：合成测试服务" />
+        <ofd:TextCode Content="不含税金额：￥100.00" />
+        <ofd:TextCode Content="税额：￥6.00" />
+        <ofd:TextCode Content="价税合计（小写）：￥106.00" />
+      </ofd:TextObject>
+    </ofd:Layer>
+  </ofd:Content>
+</ofd:Page>
