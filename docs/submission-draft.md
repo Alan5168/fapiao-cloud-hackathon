@@ -59,11 +59,12 @@ v1 支持可搜索 PDF 与 OFD。图片票与扫描型 PDF 暂不 OCR，以避�
 
 目标：Qoder 赛道。8/2–8/5 由作者在 Qoder 内完成真实迭代收尾，并在提交材料中如实说明。
 
-### 链接占位
+### 链接
 
-- 公开作品链接：`[CEO 部署后填写]`
-- 用户手册链接：`[部署后填写 /docs/user-manual.md 对应公开地址]`
-- 演示视频：`[如官方表单需要，由 CEO 决定]`
+- 公开作品链接：https://alan5168.github.io/fapiao-cloud-hackathon/
+- 源代码：https://github.com/Alan5168/fapiao-cloud-hackathon
+- 用户手册：https://github.com/Alan5168/fapiao-cloud-hackathon/blob/main/docs/user-manual.md
+- 演示视频：[如官方表单需要，由 CEO 决定]
 
 ## 小红书笔记草稿
 
